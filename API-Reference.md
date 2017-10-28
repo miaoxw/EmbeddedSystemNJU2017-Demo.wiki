@@ -13,11 +13,11 @@
 
 #### const int ANGLE_UPPER_BOUND
 下文暴露的`turnTo`函数中，`angle`参数允许传入的最小值。这个值并不是舵机可以转动的极限位置，而是出于结构安全考虑的限制。
-这个值不会小于-90，且保证小于`ANGLE_UPPER_BOUND`。
+在v1.0版本中，此常量的值为-45，之后版本的库中这个值可能会发生改变。这个值不会小于-90，且保证小于`ANGLE_UPPER_BOUND`。
 
 #### const int ANGLE_LOWER_BOUND
 下文暴露的`turnTo`函数中，`angle`参数允许传入的最大值。这个值并不是舵机可以转动的极限位置，而是出于结构安全考虑的限制。
-这个值不会大于90，且保证大于`ANGLE_LOWER_BOUND`。
+在v1.0版本中，此常量的值为45，之后版本的库中这个值可能会发生改变。这个值不会大于90，且保证大于`ANGLE_LOWER_BOUND`。
 
 ## 暴露的函数与方法
 ### int GPIO::init()
